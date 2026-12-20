@@ -1,0 +1,13 @@
+.DS_Store
+*.app/
+dist/
+.build/
+*.dmg
+*.zip
+*.p12
+*.p8
+*.key
+*.cer
+*.pem
+*.keychain*
+.env*
